@@ -2,9 +2,8 @@
 
 *Exemplu fictiv pentru formarea psihopedagogică. Durată orientativă: 30 de minute.*
 
-## Obiectiv
-
-Studenții vor explica rolul feedbackului.
+## obiectiv
+sa identifice caracteristicile educatiei
 
 ## Situație de lucru
 
